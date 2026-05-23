@@ -7,6 +7,8 @@ html,body{
     height: 100%;
     width: 100%;
     background-color: black;
+    background-image :url(https://images.pexels.com/photos/37635112/pexels-photo-37635112.jpeg );
+    background-size:cover;
 }
 :root{
     --x : 200px;
@@ -16,5 +18,5 @@ html,body{
     height: 100%;
     width: 100%;
     border: 1px solid white;
-    background: radial-gradient( at var(--x) var(--y),blue, rgb(164, 227, 27));
+    background: radial-gradient(150px at var(--x) var(--y),rgb(255,255,255,0), rgb(0,0,0,0.834));
 }
